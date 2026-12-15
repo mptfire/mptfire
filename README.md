@@ -21,4 +21,4 @@ Most of my other repositories are forks that carry open security and privacy pul
 
 ## Find me
 
-Nostr: `npub1zsyt45zfh2u28zuhvp66lljp8s6jrwlw7ckvfn34255e7jt37t9qx0xwsm` · Hive: `@mypathtofire`
+Nostr: `npub1zsyt45zfh2u28zuhvp66lljp8s6jrwlw7ckvfn34255e7jt37t9qx0xwsm` .`
