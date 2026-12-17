@@ -14,6 +14,7 @@ Building privacy-first tools for **Nostr**, **Hive** and self-hosted infrastruct
 | Notifications | [axon](https://github.com/mptfire/axon) · [axon-android](https://github.com/mptfire/axon-android) | AI-native push notifications (ntfy fork) and its Android app |
 | Bitcoin | [scruple-os](https://github.com/mptfire/scruple-os) | Read-only mining and watch-only dashboard |
 | Android | [bt-mic](https://github.com/mptfire/bt-mic) | Voice notes from a Bluetooth microphone |
+| Linux | [fireshot](https://github.com/mptfire/fireshot) | Lightweight Qt 6 screenshot + annotation tool with countdown, redaction and zero telemetry |
 
 ## Upstream contributions
 
